@@ -32,7 +32,7 @@ problem:
   augmenting-path algorithm), which is exact and essentially instant —
   this covers forests and sparse bipartite graphs.
 - **Component splitting.** Disconnected graphs are split into connected
-  graphs are split into connected components (isolated vertices need no cover) and solved independently.
+  components (isolated vertices need no cover) and solved independently.
 
 Duplicate edges, in either order, are naturally absorbed by the bitmask
 adjacency rows.
